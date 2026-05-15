@@ -1,4 +1,4 @@
-# Are Some Pitchers Just Unlucky? Analyzing ERA vs FIP in the 2026 MLB Season
+# Are Some Pitchers Just Unlucky? Analyzing ERA vs FIP to start the 2026 MLB Season
 
 ## Overview
 
