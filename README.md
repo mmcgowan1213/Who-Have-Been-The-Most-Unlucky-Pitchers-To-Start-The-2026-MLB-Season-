@@ -8,7 +8,7 @@ To answer that, I used two key pitching metrics (ERA & FIP) and examined whether
 
 ## Metrics Explained
 
-- **ERA (Earned Run Average)** — the traditional measure of a pitcher's performance. Includes outcomes that may be outside a pitcher's control, like defense and luck on balls in play.
+- **ERA (Earned Run Average)** - the traditional measure of a pitcher's performance. Includes outcomes that may be outside a pitcher's control, like defense and luck on balls in play.
 - **FIP (Fielding Independent Pitching)** — strips out defense and focuses only on what a pitcher controls: strikeouts, walks, and home runs. Often considered a better measure of true talent.
 - **Luck Gap (ERA - FIP)** — the difference between the two. A positive value means a pitcher's ERA is *higher* than their FIP, suggesting they've been pitching better than their ERA indicates.
 - **BABIP (Batting Average on Balls In Play)** — measures how often balls put in play against a pitcher fall for hits. The league average hovers around .300. A high BABIP often signals bad luck rather than bad pitching.
@@ -23,7 +23,7 @@ A scatter plot examining whether a high BABIP correlates with a pitcher being "u
 
 ## Key Findings
 
-- **Jesús Luzardo** is the clearest example of an unlucky pitcher in 2026, posting a Luck Gap of nearly 3 runs — far ahead of anyone else in the sample.
+- **Jesús Luzardo** is the clearest example of an unlucky pitcher in 2026, posting a Luck Gap of nearly 3 runs, which far ahead of anyone else in the sample.
 - There is a **positive relationship between BABIP and the Luck Gap**, supporting the idea that pitchers allowing more hits on balls in play tend to have higher ERAs relative to their FIP.
 - Pitchers like **Logan Webb, Carmen Mlodzinski, and Michael Lorenzen** also appear to be outperforming their ERAs based on FIP.
 
